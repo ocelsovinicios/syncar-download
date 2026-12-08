@@ -21,9 +21,24 @@ O Syncar ainda está em teste e não tem assinatura paga, então o sistema avisa
 **Windows:** abra o arquivo baixado. Se aparecer a tela azul, clique em
 **Mais informações › Executar assim mesmo**.
 
-**Mac:** abra o arquivo baixado e arraste o Syncar para a pasta Aplicativos. Tente abrir o
-Syncar uma vez; quando o Mac bloquear, vá em **Ajustes do Sistema › Privacidade e
-Segurança** e clique em **Abrir Mesmo Assim**.
+**Mac:** abra o arquivo baixado, arraste o Syncar para a pasta **Aplicativos** e abra por lá.
+
+Na primeira vez aparece **“O Item Syncar Não Foi Aberto — A Apple não pôde verificar…”**.
+Isso é normal em app sem assinatura paga. Faça assim:
+
+1. Clique em **OK**. **Não** clique em “Mover para o Lixo”.
+2. Abra o menu da maçã › **Ajustes do Sistema** › **Privacidade e Segurança**.
+3. Role até o fim, em **Segurança**, e clique em **Abrir Mesmo Assim** ao lado de “Syncar”.
+4. Digite a senha do Mac e confirme em **Abrir Mesmo Assim**.
+
+É só na primeira vez. Depois o Syncar abre normalmente.
+
+**Se o botão “Abrir Mesmo Assim” não aparecer:** com o Syncar já em Aplicativos, abra o
+app **Terminal**, cole a linha abaixo, aperte Enter e abra o Syncar de novo.
+
+```
+xattr -dr com.apple.quarantine /Applications/Syncar.app
+```
 
 ## Versão de teste
 
